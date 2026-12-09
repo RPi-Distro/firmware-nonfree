@@ -1,3 +1,13 @@
+firmware-nonfree (1:20260519-1~bpo13+1+rpt4) trixie; urgency=medium
+
+  [ macmpi ]
+  * rpi-brcmfmac.conf: document disabled options (#64)
+
+  [ Phil Elwell ]
+  * Revert 43455 (Pi 5, 4B, 3B+) firmware to 7.45.265
+
+ -- Serge Schneider <serge@raspberrypi.com>  Wed, 09 Dec 2026 10:04:31 +0000
+
 firmware-nonfree (1:20260519-1~bpo13+1+rpt3) trixie; urgency=medium
 
   [ Phil Elwell ]
